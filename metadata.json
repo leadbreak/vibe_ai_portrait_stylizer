@@ -1,0 +1,5 @@
+{
+  "name": "AI Portrait Stylizer",
+  "description": "Upload your photos and a reference image to generate new portraits in the desired style. This app uses generative AI to blend your facial features with the reference's ambiance, clothing, and background, while preserving your unique identity.",
+  "requestFramePermissions": []
+}
